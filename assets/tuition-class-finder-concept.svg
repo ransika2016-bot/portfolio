@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="720" viewBox="0 0 1280 720" role="img" aria-labelledby="t d">
+<title id="t">Tuition Class Finder — AI-generated concept illustration</title>
+<desc id="d">A conceptual laptop interface showing tuition class search, subject cards and a weekly schedule, rather than an actual application screenshot.</desc>
+<defs>
+ <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#101a19"/><stop offset=".6" stop-color="#142d2a"/><stop offset="1" stop-color="#0c1112"/></linearGradient>
+ <radialGradient id="glow"><stop stop-color="#ceff52" stop-opacity=".34"/><stop offset="1" stop-color="#ceff52" stop-opacity="0"/></radialGradient>
+ <linearGradient id="glass" x1="0" y1="0" x2="0" y2="1"><stop stop-color="#24352e"/><stop offset="1" stop-color="#111919"/></linearGradient>
+ <filter id="shadow"><feDropShadow dx="0" dy="16" stdDeviation="19" flood-color="#000" flood-opacity=".5"/></filter>
+</defs>
+<rect width="1280" height="720" fill="url(#bg)"/>
+<circle cx="1060" cy="115" r="480" fill="url(#glow)"/>
+<g opacity=".12" stroke="#c7f76a"><path d="M0 75H1280M0 145H1280M0 215H1280M0 285H1280M0 355H1280M0 425H1280M0 495H1280M0 565H1280M0 635H1280"/><path d="M70 0V720M170 0V720M270 0V720M370 0V720M470 0V720M570 0V720M670 0V720M770 0V720M870 0V720M970 0V720M1070 0V720M1170 0V720"/></g>
+<g font-family="Arial,Helvetica,sans-serif">
+ <rect x="66" y="110" width="148" height="32" rx="16" fill="#d6ff4c"/><text x="140" y="131" font-size="15" font-weight="700" fill="#182517" text-anchor="middle">PROJECT CONCEPT</text>
+ <text x="66" y="222" fill="#fff" font-size="57" font-weight="900" letter-spacing="-2">TUITION</text>
+ <text x="66" y="280" fill="#d6ff4c" font-size="57" font-weight="900" letter-spacing="-2">CLASS FINDER</text>
+ <text x="66" y="332" fill="#b6c6bd" font-size="20">Discover classes. Plan your week.</text>
+ <text x="66" y="360" fill="#b6c6bd" font-size="20">Connect students with tutors.</text>
+ <g font-size="16" fill="#f3f6f1"><rect x="65" y="410" width="265" height="56" rx="15" fill="#21342f" stroke="#4b7265"/><circle cx="99" cy="438" r="9" fill="#d6ff4c"/><text x="122" y="444">Class discovery</text>
+ <rect x="65" y="477" width="265" height="56" rx="15" fill="#21342f" stroke="#4b7265"/><rect x="90" y="500" width="17" height="17" rx="3" fill="#d6ff4c"/><text x="122" y="511">Timetable planning</text>
+ <rect x="65" y="544" width="265" height="56" rx="15" fill="#21342f" stroke="#4b7265"/><path d="M99 563l4 8 9 1-7 6 2 9-8-4-8 4 2-9-7-6 9-1Z" fill="#d6ff4c"/><text x="122" y="579">Ratings &amp; reviews</text></g>
+</g>
+<g filter="url(#shadow)">
+ <rect x="417" y="83" width="790" height="538" rx="20" fill="#0a0e0e" stroke="#5e7666" stroke-width="3"/>
+ <rect x="431" y="97" width="762" height="510" rx="11" fill="#f1f3ed"/>
+ <path d="M442 97H1182Q1193 97 1193 108V160H431V108Q431 97 442 97Z" fill="#172a27"/>
+ <circle cx="457" cy="126" r="7" fill="#d6ff4c"/><circle cx="480" cy="126" r="7" fill="#607c72"/><circle cx="503" cy="126" r="7" fill="#607c72"/>
+ <text x="539" y="134" font-family="Arial" font-size="24" font-weight="bold" fill="#f2fff1">Tuition<tspan fill="#d6ff4c">Finder</tspan></text>
+ <g font-family="Arial" font-size="15" fill="#b5cfc3"><text x="880" y="132">Explore</text><text x="959" y="132">Schedule</text><text x="1065" y="132">Account</text></g>
+ <text x="465" y="219" font-family="Arial" font-size="30" font-weight="bold" fill="#192821">Find your next class.</text>
+ <text x="465" y="248" font-family="Arial" font-size="15" fill="#75857b">Find the right subject, grade and schedule for you.</text>
+ <rect x="466" y="269" width="535" height="53" rx="13" fill="#fff" stroke="#d6ded4"/><circle cx="493" cy="294" r="10" fill="none" stroke="#789183" stroke-width="2"/><path d="M500 301l8 8" stroke="#789183" stroke-width="2"/>
+ <text x="523" y="303" font-family="Arial" font-size="16" fill="#8e9d91">Search by class, grade or teacher</text><rect x="1008" y="269" width="152" height="53" rx="13" fill="#d6ff4c"/><text x="1084" y="303" font-family="Arial" font-size="17" font-weight="bold" fill="#17251a" text-anchor="middle">SEARCH</text>
+ <text x="467" y="369" font-family="Arial" font-size="20" font-weight="bold" fill="#1a2b25">Featured subjects</text>
+ <g font-family="Arial">
+ <rect x="466" y="390" width="210" height="144" rx="14" fill="#e1f0dc"/><rect x="480" y="405" width="180" height="64" rx="10" fill="#b3d39e"/><text x="570" y="451" text-anchor="middle" font-size="40" font-weight="bold" fill="#426340">∑</text><text x="483" y="495" font-size="19" font-weight="bold" fill="#26362d">Mathematics</text><text x="483" y="519" font-size="13" fill="#68786b">Grades 9–13</text>
+ <rect x="690" y="390" width="210" height="144" rx="14" fill="#e5eafa"/><rect x="704" y="405" width="182" height="64" rx="10" fill="#b7c7f0"/><text x="795" y="451" text-anchor="middle" font-size="36" font-weight="bold" fill="#3b5590">⚛</text><text x="708" y="495" font-size="19" font-weight="bold" fill="#26362d">Science</text><text x="708" y="519" font-size="13" fill="#68786b">Grades 9–11</text>
+ <rect x="914" y="390" width="245" height="144" rx="14" fill="#faeadb"/><rect x="928" y="405" width="217" height="64" rx="10" fill="#f0cb96"/><text x="1035" y="451" text-anchor="middle" font-size="32" font-weight="bold" fill="#88602d">ABC</text><text x="931" y="495" font-size="19" font-weight="bold" fill="#26362d">English</text><text x="931" y="519" font-size="13" fill="#68786b">Grades 9–13</text>
+ </g>
+ <rect x="540" y="621" width="540" height="12" rx="6" fill="#101612"/><path d="M450 625H1180L1236 644H395Z" fill="#6c776e"/><rect x="566" y="635" width="500" height="5" rx="2" fill="#99a79b"/>
+</g>
+<text x="70" y="682" fill="#c6d1c4" font-family="Arial" font-size="15" letter-spacing="2">AI-GENERATED CONCEPT • NOT AN ACTUAL SCREENSHOT</text>
+</svg>
